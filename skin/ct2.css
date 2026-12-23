@@ -2231,5 +2231,7 @@ html.ct2.perla #ct .pnt{color:#2f2a3a} html.ct2.perla #ct .att q, html.ct2.perla
 html.ct2.perla #ct .attg0{color:color-mix(in srgb,var(--k) 50%,#3a2a52)} html.ct2.perla #ct .curg h3 svg{color:#9c3f7c} html.ct2.perla #ct .spm{background:rgba(80,60,110,.12)} html.ct2.perla #ct .p3t{background:linear-gradient(0deg,rgba(24,16,40,.92) 26%,rgba(24,16,40,.5) 60%,transparent)} html.ct2.perla #ct .calb{stroke:#7a63a8} html.ct2.perla #ct .cons{background:rgba(20,121,90,.06); box-shadow:inset 0 0 0 1px rgba(20,121,90,.35)}
 #ct .indz .px{color:#8a2f63}
 
+#ct .post.viando{opacity:.45;transition:opacity .3s} #ct .post.svan{opacity:0;transform:scale(.97);filter:blur(6px);transition:opacity .5s,transform .5s,filter .5s} @media (prefers-reduced-motion:reduce){#ct .post.svan{transform:none;filter:none}}
+
 html.ct2.perla #ct{--pink-t:#c2307a; --hot-t:#b81f69; --mint-t:#14795a; --butter-t:#8a6500; --lilac-t:#7443b0}
 html.ct2.perla #ct :is(.counter,.salh,.t-head,#henshin,.henbox,.lcd,.lcdh,.lcd2,.scr,.tvs,.phone,.dcard,.diary,.cabs,.gs,.scre){--pink-t:var(--pink); --hot-t:var(--hot); --mint-t:var(--mint); --butter-t:var(--butter); --lilac-t:var(--lilac)}
