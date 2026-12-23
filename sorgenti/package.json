@@ -1,0 +1,1 @@
+{"name":"crystal-tokyo-2","private":true,"type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"postcss":"^8.4.0"}}
