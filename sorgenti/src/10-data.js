@@ -176,7 +176,7 @@ var SIGILLI=[
   ['prima','La prima luce','Il tuo primo messaggio','heart'],['carta','Hai una carta','Una scheda approvata','star'],['dieci','Dieci righe di cielo','Dieci messaggi','moon'],['cento','Centotto rintocchi','108 messaggi','gem'],
   ['giro','Turista','Hai visitato tutti i quartieri','heart'],['notte','3:33','Eri qui alle tre e trentatré','moon'],['capsula','Capsula fortunata','Hai girato la manopola dieci volte','gem'],['compact','Specchio, specchio','Hai aperto il compact sette volte','heart'],
   ['critico','Doppio sei','Un tuo tiro critico','star'],['trasf','Potere!','La tua prima trasformazione in scena','star'],['segn','Occhi aperti','Una segnalazione aperta da te','gem'],['arcob','I sette frammenti','Hai trovato tutti i cristalli arcobaleno','gem'],
-  ['corti','Araldo','Hai visitato tutte le Corti','star'],['alfabeto','Poliglotta','Hai scritto in alfabeto lunare','moon'],['arcade','Un gettone ancora','Hai giocato a tutti i cabinati','heart'],['corridoio','Il corridoio proibito','Lo sai tu','moon']
+  ['corti','Araldo','Hai visitato tutte le Corti','star'],['alfabeto','Poliglotta','Hai scritto in alfabeto lunare','moon'],['arcade','Un gettone ancora','Hai giocato a tutti i cabinati','heart'],['corridoio','Il corridoio proibito','Lo sai tu','moon'],['modulo','Modulo 27-B','Cinque timbri su cinque','star']
 ];
 
 /* ---------- frasi e voci della città ---------- */
@@ -185,7 +185,7 @@ var VOCI=['La campana del santuario stanotte ha suonato due volte.','Al molo 9 h
 var PNGC={ondine:['Ondine','gatta, mentore, coscienza a quattro zampe','#ffe680'],reggenza:['Reggenza·net','sistema automatico dell’Ufficio','#d8b4ff'],voce:['La voce nel guscio','nessuno sa chi sia','#ffffff']};
 var REGNET=[
   [/ciao|salve|hey|buongiorno|buonasera/,'Buongiorno, cittadino. La Reggenza ricambia il saluto entro tre giorni lavorativi. Io, subito.'],
-  [/dove|inizi|comin|nuov/,'Percorso consigliato: 1) il test dell’Astro, 2) il Codice, 3) l’Officina della Stella. Ci vogliono venti minuti, tè escluso.',[['Test dell’Astro','#astro'],['Officina','#officina']]],
+  [/dove|inizi|comin|nuov/,'Percorso consigliato: 1) il test dell’Astro, 2) il Codice, 3) l’Officina della Stella. Ci vogliono venti minuti, tè escluso.',[['Il Calderone','#calderone'],['Modulo 27-B','#modulo']]],
   [/stell|astro|corte|corti|seggi/,'Le Corti sono dieci, i seggi quaranta. Uno per stella: se è acceso, è preso.',[['Le Corti','#corti']]],
   [/dad|tir|regol|azion/,'Scrivi [tiro Danzare] nel post. I dadi li tiro io dal numero del messaggio: nessuno li può rifare, nemmeno io.',[['Regolamento lampo','#regole']]],
   [/crep|stress/,'Le Crepe si segnano con [crepe Nome +1]. Il conto lo tengo io, tu preoccupati del resto.'],
@@ -195,6 +195,8 @@ var REGNET=[
   [/gioc|cerc|qualcuno/,'Cerco giocata: lasci una stella accesa e chi passa la vede.',[['Cerco giocata','#cerco']]],
   [/mimas|quarant/,'Voce non presente in archivio. Vuole smettere di cercarla?'],
   [/regina|palazzo|guscio/,'Il Palazzo è chiuso per ferie dal 21 dicembre 3026. L’Ufficio non commenta i rumori.'],
+  [/aiuto|problema|segnal|male|staff/,'Se qualcosa non va, scrivi allo staff: è un messaggio privato, e c’è scritto che cosa succede dopo.',[['Parla con lo staff','#parla'],['Stare bene','#cura']]],
+  [/privacy|dati|cancell/,'I cassetti sono tuoi. Le istruzioni per svuotarli stanno in una pagina sola.',[['Privacy','#privacy']]],
   [/chi sei|bot|vero|persona/,'Sono un programma: poche righe di codice con un timbro. Non leggo i tuoi messaggi e non li invio a nessuno.'],
   [/grazie/,'Prego. Ho protocollato la gentilezza con il numero 27-♥.'],
   [/amor|ti amo|bacio/,'Modulo 14-C, «Dichiarazioni». In coda ci sono altre 306 persone.'],
