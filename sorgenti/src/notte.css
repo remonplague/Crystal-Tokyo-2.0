@@ -402,3 +402,4 @@ html.perla #phases{background:none; box-shadow:none} html.perla .fact .px, html.
 .steps .ok::before{content:'✓'; color:#1b1020; background:var(--iri); font:700 13px/1 var(--f-b)}
 .steps .on{color:#1b1020; background:var(--iri)}
 .page-r .body li::marker{content:'· '; color:#d4c3ff}
+.ptext > .roll, .ptext > .clk{clear:both}
