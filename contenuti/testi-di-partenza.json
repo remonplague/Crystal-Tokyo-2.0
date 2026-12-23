@@ -430,5 +430,37 @@
   "posts": [
    "[i]Promemoria per lo staff. La skin è pubblica, quindi i segreti veri della trama restano qui o fuori dal forum, mai nel codice.[/i]\n\n- Orologi della città: si muovono dalla sala controllo.\n- Schede: Banco delle schede, stessa pagina.\n- Lockdown: tutte le sezioni sono invisibili e chiuse finché non si decide di aprire."
   ]
+ },
+ {
+  "sec": "richieste",
+  "title": "Stelle gemelle",
+  "desc": "Chi si offre di giocare la prima scena con chi arriva",
+  "posts": [
+   "[i]La pagina Stella gemella legge e scrive qui. Per offrirti usa il tasto in quella pagina.[/i]\n\nGemella: sì oppure no\nQuando: \nMi piace: \nNota: "
+  ]
+ },
+ {
+  "sec": "richieste",
+  "title": "Linee e veli",
+  "desc": "Che cosa non vuoi mai in scena, e che cosa può succedere fuori scena",
+  "posts": [
+   "[i]Una riga per persona. Si scrive dalla pagina Stare bene, e la legge chi gioca con te.[/i]\n\nLinee: quello che non vuoi mai\nVeli: quello che può succedere, ma fuori scena"
+  ]
+ },
+ {
+  "sec": "richieste",
+  "title": "Registro dei consensi",
+  "desc": "Le risposte al comando [chiedo Nome: che cosa]",
+  "posts": [
+   "[i]Prima di ferire o controllare il personaggio di un altro si chiede. Le risposte finiscono qui da sole.[/i]\n\nRichiesta: numero del messaggio\nPer: personaggio\nRisposta: sì, no, parliamone"
+  ]
+ },
+ {
+  "sec": "eternity",
+  "title": "Registro della moderazione",
+  "desc": "Solo staff: chi, che cosa, perché",
+  "posts": [
+   "[i]Qui restano i richiami, le pause e le esclusioni, con il motivo scritto in modo chiaro. Lo legge solo lo staff. Si compila dalla Sala controllo.[/i]\n\nChi: \nMisura: \nDove: \nMotivo: "
+  ]
  }
 ]
