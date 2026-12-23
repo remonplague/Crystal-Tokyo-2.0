@@ -2,14 +2,14 @@
 
 Elenco completo delle idee del catalogo di dicembre 2026 (idee nuove e oggetti della saga), divise in **dentro** e **non ancora**.
 Un’idea è «dentro» solo se funziona sul forum; quelle fatte a metà sono contate tra le mancanti.
-**In totale: 152 dentro, 485 non ancora.**
+**In totale: 185 dentro, 452 non ancora.**
 
 
-## Arrivare (3 su 22)
+## Arrivare (22 su 22)
 
-**Dentro:** Il test dell'Astro; Prenota una stella per 48 ore; La scheda che ti aspetta.
+**Dentro:** Il test dell'Astro; Il test della Vocazione; Che origine sei?; La prima notte; Modulo 27-B; Prenota una stella per 48 ore; Stelle in attesa; Che cos'è un play by forum?; Tre porte; La versione da tre minuti; Glossario vivo; La giocata spiegata; La scheda che ti aspetta; Stella gemella; Mentre dormivi; Trenta secondi di trailer; C'è qualcuno alla porta; Il prossimo passo; Per chi torna dopo anni; Presentazioni già pronte; La porta dei saluti; Chi incontrerai.
 
-**Non ancora:** Il test della Vocazione; Che origine sei?; La prima notte; Modulo 27-B; Stelle in attesa; Che cos'è un play by forum?; Tre porte; La versione da tre minuti; Glossario vivo; La giocata spiegata; Stella gemella; Mentre dormivi; Trenta secondi di trailer; C'è qualcuno alla porta; Il prossimo passo; Per chi torna dopo anni; Presentazioni già pronte; La porta dei saluti; Chi incontrerai.
+**Non ancora:** niente.
 
 ## La scheda (14 su 36)
 
@@ -125,11 +125,11 @@ Un’idea è «dentro» solo se funziona sul forum; quelle fatte a metà sono co
 
 **Non ancora:** Tutto quello che ti aspetta; Chiudi e archivia; Il quadro delle stagioni; Interruttori; Modalità prova; Un passo indietro; Cercaimmagini rotte; Raccoglitore di errori; Segnala un problema; Cassetta delle idee; La bibbia della trama; PNG per master; Risposte salvate; Turni dello staff; Una città piena di gente finta; Contare le visite senza spiare; Copia di ogni notte; Un motore solo per tutti i tuoi forum; Manuale per lo staff; Registro delle decisioni; Domande all'ingresso; Controllo di coerenza.
 
-## Comodità, sicurezza, accesso (8 su 19)
+## Comodità, sicurezza, accesso (19 su 19)
 
-**Dentro:** Tasto pausa; Meno movimento; Caratteri che si leggono; Solo tastiera; Una versione telefono tutta sua; Cartello «sono via»; Parla con lo staff; I bot dicono di essere bot.
+**Dentro:** Tasto pausa; Linee e veli; Chiedere prima di fare male; Temi da sfocare; Meno movimento; Caratteri che si leggono; Non solo con il colore; Solo tastiera; Leggibile da uno screen reader; Versione leggera; Una versione telefono tutta sua; Silenzia qualcuno; Cartello «sono via»; Parla con lo staff; Privacy in parole semplici; Limite di peso; Descrizioni per le immagini; I bot dicono di essere bot; Biglietto della buonanotte.
 
-**Non ancora:** Linee e veli; Chiedere prima di fare male; Temi da sfocare; Non solo con il colore; Leggibile da uno screen reader; Versione leggera; Silenzia qualcuno; Privacy in parole semplici; Limite di peso; Descrizioni per le immagini; Biglietto della buonanotte.
+**Non ancora:** niente.
 
 ## Fuori dal forum (0 su 15)
 
@@ -149,11 +149,11 @@ Un’idea è «dentro» solo se funziona sul forum; quelle fatte a metà sono co
 
 **Non ancora:** Dadi integrati; Discussioni programmate; Indirizzi puliti per le pagine; Chiamare un gruppo intero; Newsletter con le ultime discussioni; Notifiche push; Distintivi per gruppo o persona; Punti e negozietto; Chi ha letto; Note automatiche sui primi post; Conto alla rovescia; Sondaggi a risposta multipla; Storia dei messaggi; La tagboard dove vuoi; I dati ufficiali.
 
-## Le funzioni di ogni giorno (18 su 21)
+## Le funzioni di ogni giorno (21 su 21)
 
-**Dentro:** Cercare; Spostarsi tra le sezioni; Cambiare personaggio; Avvisi; Posta privata; L'assistente del sito; Profilo e tessera; Ingresso al sito; Manuale; Archivio delle giocate; «Segna tutto come letto»; Assenze; Ringraziare per un post; Spoiler e discussioni chiuse; Tema chiaro e scuro; Pannello dello staff; Area nascosta; Tornare a caso.
+**Dentro:** Cercare; Spostarsi tra le sezioni; Cambiare personaggio; Avvisi; Posta privata; Entrare in chat la prima volta; L'assistente del sito; Profilo e tessera; Ingresso al sito; Iscriversi e scegliere la stella; Manuale; Archivio delle giocate; «Segna tutto come letto»; Assenze; Ringraziare per un post; Spoiler e discussioni chiuse; Tema chiaro e scuro; Moderazione; Pannello dello staff; Area nascosta; Tornare a caso.
 
-**Non ancora:** Entrare in chat la prima volta; Iscriversi e scegliere la stella; Moderazione.
+**Non ancora:** niente.
 
 ## Premi, raccolte, economia (3 su 6)
 

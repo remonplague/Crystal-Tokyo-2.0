@@ -39,6 +39,22 @@ Per aprire la città servono tutte e due le cose, in quest'ordine: permessi dell
 
 Sono tutte dentro la homepage, dopo il cancelletto: `#corti`, `#corte/giove`, `#astro`, `#officina`, `#mappa`, `#bestiario`, `#fazioni`, `#vocazioni`, `#regole`, `#alfabeto`, `#canale`, `#calendario`, `#premi`, `#indizi`, `#prisma`, `#segnalazioni`, `#biglietti`, `#cerco`, `#mercato`, `#arcade`, `#sigilli`, `#fuori`, `#sala` (solo staff). Due non sono in nessun menu.
 
+**Per chi arriva:** `#porte` (tre porte), `#via/…` (i tre percorsi), `#cose`, `#primanotte` (prologo giocabile), `#vocazione` e `#origine` (i test), `#calderone` (le scelte raccolte), `#modulo` (i cinque timbri), `#attesa` (dodici personaggi da adottare), `#spiegata` (una giocata con le note a margine), `#glossario`, `#ritorno` (per chi torna alla saga), `#presentati`, `#gemelle`, `#incontri`, `#dormivi`, `#saluti`. Alla prima visita parte il trailer, una volta sola.
+
+**Per stare bene:** `#cura` (linee e veli, temi da sfocare, persone silenziate), `#parla` (messaggio privato allo staff, già compilato), `#privacy`.
+
+## Guardare il sito con gli occhi di un altro
+
+Sala controllo, scheda **Prima di aprire**: visitatore, nuovo iscritto o giocatore. L'anteprima usa una memoria sua e non pubblica niente. Si esce con «Torna te stesso».
+
+## Moderazione
+
+Sala controllo, scheda **Moderazione**: richiami già scritti (partono come messaggio privato, dopo averli riletti) e registro delle decisioni nella sezione dello staff. I messaggi di `#parla` arrivano a chi è elencato in `S` nella configurazione `CT2`; senza `S`, a Skylark.
+
+## Peso
+
+`node build.mjs` scrive quanto pesano i tre file compressi e avvisa se passano il limite: 200 KB lo script, 75 KB lo stile, 4 KB l'avvio.
+
 ## Scrivere una giocata
 
 Il primo rigo `[come Nome]` lo mette da solo lo scrittoio. Gli altri comandi:
@@ -52,6 +68,7 @@ Il primo rigo `[come Nome]` lo mette da solo lo scrittoio. Gli altri comandi:
 | `[orologio Nome 0/6]`, `[scatto Nome +1]` | Orologi della scena |
 | `[crepe Nome +1]`, `[retaggio Nome +1]` | Tracce del personaggio |
 | `[luogo …]`, `[ora 03:12]`, `[oggetto Nome: com'è]`, `[indizio …]` | Scena, oggetti, muro degli indizi |
+| `[chiedo Nome: che cosa]` | Chiede il permesso prima di ferire o controllare il personaggio di qualcuno: la risposta resta nel registro dei consensi |
 | `[messaggio Nome]…[/messaggio]`, `[pensiero]`, `[off]`, `[lettera]`, `[sogno]` | Formati speciali |
 | `[foto indirizzo \| didascalia]`, `[musica …]`, `[png Nome \| chi è]`, `[avviso …]`, `[passo]` | Il resto |
 
@@ -67,6 +84,9 @@ La skin legge e scrive in queste discussioni: non vanno cancellate né rinominat
 | `volti`, `posti` | Volti occupati, Prenotazioni delle stelle | Prestavolti, prenotazioni di 48 ore |
 | `cerco`, `registro` | Cerco giocata, Il registro del Mercato | Annunci, lumi e acquisti |
 | `frequenza`, `prisma`, `biglietti`, `record` | Frequenza aperta, La rete Prisma, Il santuario dei bigliettini, I record della sala giochi | Telefono, foto, bigliettini, punteggi |
+| `gemelle` | Stelle gemelle | Chi si offre di accompagnare i nuovi |
+| `linee`, `consensi` | Linee e veli, Registro dei consensi | Che cosa ognuno non vuole in scena, i permessi dati |
+| `modreg` | Registro della moderazione | Solo staff: richiami e decisioni |
 
 ## Se qualcosa si rompe
 
