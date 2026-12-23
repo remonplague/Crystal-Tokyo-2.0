@@ -1,0 +1,17 @@
+/* Crystal Tokyo 2.0 · CSS di emergenza
+   La skin vera arriva dal riquadro in cima. Questo foglio lavora solo se la skin non parte
+   (niente JavaScript, jsDelivr irraggiungibile): il forum resta scuro e leggibile. */
+:is(html:not(.ct2),html.ct-nude){background:#09080d}
+:is(html:not(.ct2),html.ct-nude) body{margin:0;padding:0 14px 60px;background:radial-gradient(90% 60% at 50% 0,#1b1628,#09080d 70%) fixed;color:#e6e2ee;font:400 16px/1.7 "Zen Kaku Gothic New",system-ui,-apple-system,"Segoe UI",sans-serif}
+:is(html:not(.ct2),html.ct-nude) a{color:#d4c3ff;text-decoration:none}
+:is(html:not(.ct2),html.ct-nude) a:hover{color:#ffc2df;text-decoration:underline}
+:is(html:not(.ct2),html.ct-nude) .container{max-width:1080px;margin:0 auto}
+:is(html:not(.ct2),html.ct-nude) .header a{display:block;padding:44px 10px 26px;text-align:center;color:#fbf9ff;font:900 44px/1 "Unbounded",system-ui,sans-serif;text-decoration:none}
+:is(html:not(.ct2),html.ct-nude) .menuwrap{background:#12111a;border-radius:18px}
+:is(html:not(.ct2),html.ct-nude) :is(.mainbg,.skin_tbl,.mback,.darkbar,.title,.List > li,.big_list > li){background:#12111a;color:#e6e2ee;border-color:#2a2636}
+:is(html:not(.ct2),html.ct-nude) .skin_tbl{width:100%;margin:0 0 18px;border:1px solid #2a2636;border-radius:22px;overflow:hidden}
+:is(html:not(.ct2),html.ct-nude) :is(.mtitle,.mback_center){margin:0;padding:12px 18px;background:linear-gradient(115deg,#ffc2df,#d4c3ff 28%,#a9d6ff 52%,#b6f3e6 74%,#ffe2bd);color:#1b1020;font-weight:700}
+:is(html:not(.ct2),html.ct-nude) :is(input,textarea,select){padding:9px 13px;border:1px solid #423c53;border-radius:14px;background:#17151f;color:#fbf9ff;font:inherit}
+:is(html:not(.ct2),html.ct-nude) :is(input[type=submit],input[type=button],button,.forminput){background:linear-gradient(115deg,#ffc2df,#d4c3ff 28%,#a9d6ff 52%,#b6f3e6 74%,#ffe2bd);color:#1b1020;font-weight:700;cursor:pointer}
+:is(html:not(.ct2),html.ct-nude) img{max-width:100%;height:auto}
+html.ct2{scrollbar-gutter:stable}
