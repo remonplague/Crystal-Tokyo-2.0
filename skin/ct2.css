@@ -2062,6 +2062,7 @@ html.ct2.perla #ct #phases{background:none; box-shadow:none} html.ct2.perla #ct 
 #ct .steps .ok::before{content:'✓'; color:#1b1020; background:var(--iri); font:700 13px/1 var(--f-b)}
 #ct .steps .on{color:#1b1020; background:var(--iri)}
 #ct .page-r .body li::marker{content:'· '; color:#d4c3ff}
+#ct .ptext > .roll, #ct .ptext > .clk{clear:both}
 
 html.ct2.perla #ct{--pink-t:#c2307a; --hot-t:#b81f69; --mint-t:#14795a; --butter-t:#8a6500; --lilac-t:#7443b0}
 html.ct2.perla #ct :is(.counter,.salh,.t-head,#henshin,.henbox,.lcd,.lcdh,.lcd2,.scr,.tvs,.phone,.dcard,.diary,.cabs,.gs,.scre){--pink-t:var(--pink); --hot-t:var(--hot); --mint-t:var(--mint); --butter-t:var(--butter); --lilac-t:var(--lilac)}
